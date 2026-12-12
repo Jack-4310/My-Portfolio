@@ -20,7 +20,7 @@ const SKILLS = {
   ],
 };
 
-export default function Skills() {
+function Skills() {
   return (
     <section id="skills">
       <SectionHead
@@ -48,3 +48,5 @@ export default function Skills() {
     </section>
   );
 }
+
+export default  Skills
