@@ -1,6 +1,6 @@
 import "./App.css";
 import Navbar from "./Navbar";
-//import Hero from "./Hero";
+import Hero from "./Hero";
 //import About from "./About.jsx";
 //import TechStack from "./TechStack";
 //import Skills from "./Skills";
@@ -12,6 +12,7 @@ function App() {
   return (
     <div className="wrap" id="home">
       <Navbar />
+        <Hero />
       
     </div>
   );
