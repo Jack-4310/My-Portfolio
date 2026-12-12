@@ -2,6 +2,7 @@ import "./App.css";
 import Navbar from "./Navbar";
 import Hero from "./Hero";
 import About from "./About.jsx";
+import Skills from "./Skills.jsx";
 
 
 function App() {
@@ -10,7 +11,7 @@ function App() {
       <Navbar />
         <Hero />
         <About />
-      
+        <Skills />
     </div>
   );
 }
