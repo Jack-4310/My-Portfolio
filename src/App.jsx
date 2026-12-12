@@ -6,6 +6,7 @@ import Skills from "./Skills.jsx";
 import Projects from "./Projects.jsx";
 import Services from "./Services.jsx";
 import TechStack from "./TechStack.jsx";
+import Contact from "./Contact.jsx";
 
 
 function App() {
@@ -18,6 +19,7 @@ function App() {
         <Skills />
         <Projects />
         <Services/>
+        <Contact/>
     </div>
   );
 }
