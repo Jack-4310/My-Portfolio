@@ -4,6 +4,7 @@ import Hero from "./Hero";
 import About from "./About.jsx";
 import Skills from "./Skills.jsx";
 import Projects from "./Projects.jsx";
+import Services from "./Services.jsx";
 
 
 function App() {
@@ -14,6 +15,7 @@ function App() {
         <About />
         <Skills />
         <Projects />
+        <Services/>
     </div>
   );
 }
